@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Shazwan&font=Nunito&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Advent%20of%20Code%202026%20Python&descAlignY=62&animation=fadeIn)
+![Advent of Code 2026](https://capsule-render.vercel.app/api?type=waving&color=0:2d0057,50:6a0dad,100:9b59b6&fontColor=FFD700&height=230&section=header&text=Advent%20of%20Code%202026&fontSize=52&fontAlignY=38&desc=Algorithmics%20Seremban%202%20%7C%20Melaka&descSize=20&descAlignY=58&animation=fadeIn)
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Advent of Code](https://img.shields.io/badge/Advent%20of%20Code-2026-00cc66?style=for-the-badge&logo=adventofcode&logoColor=white)
